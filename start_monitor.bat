@@ -8,7 +8,7 @@ color 0A
 echo.
 echo ╔════════════════════════════════════════════════════════╗
 echo ║    Network Traffic Monitor - Packet Capture Service    ║
-echo ║              Running as: %USERNAME%                    
+echo ║              Running as: %USERNAME%                    ║
 echo ╚════════════════════════════════════════════════════════╝
 echo.
 
